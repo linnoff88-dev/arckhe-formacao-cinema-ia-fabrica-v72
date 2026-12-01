@@ -1,7 +1,7 @@
 {
   "id": "formacao-cARCKHÉ-ia-fabrica-v72",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/
   "nome": "A fábrica de vídeo com agentes",
   "sub": "Formaçêo CARCKHÉ com IA · curso 4 de 6",
   "volta": {
@@ -23,19 +23,19 @@
       "mp4": "https://github.com/linnoff88-dev/iacultivada/releases/download/video-v2.0.0/iacultivada-pt.mp4",
       "poster": "assets/img/poster-iacultivada.jpg",
       "vtt": "assets/vtt/iacultivada-pt.vtt",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/
       "idiomas": {
         "en": {
           "mp4": "https://github.com/linnoff88-dev/iacultivada/releases/download/video-v2.0.0/iacultivada-en.mp4",
           "vtt": "assets/vtt/iacultivada-en.vtt",
           "duracao": "10 min",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/
         },
         "es": {
           "mp4": "https://github.com/linnoff88-dev/iacultivada/releases/download/video-v2.0.0/iacultivada-es.mp4",
           "vtt": "assets/vtt/iacultivada-es.vtt",
           "duracao": "9 min",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/
         }
       }
     },
@@ -45,7 +45,7 @@
       "mp4": "https://github.com/linnoff88-dev/docflow/releases/download/video-v1.0.0/docflow-egito-pt.mp4",
       "poster": "assets/img/poster-egito.jpg",
       "vtt": "assets/vtt/egito-pt.vtt",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/
     }
   },
   "inicio": {
