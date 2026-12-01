@@ -128,7 +128,7 @@
           },
           {
             "rot": "Por qué la versión fija",
-            "html": "<p>La skill en el commit a87b382 llama a <code>npx hyperframes</code> sin versión, y el curso anterior fijaba <code>0.8.66</code>. Los bloques de este curso usan <code>hyperframes@0.8.176</code> (npm, 19/10/2026) y <code>HYPERFRAMES_NO_TELEMETRY=1</code>. El porqué, y el resto de HyperFrames, está en el <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/ 3</a>.</p>"
+            "html": "<p>La skill en el commit a87b382 llama a <code>npx hyperframes</code> sin versión, y el curso anterior fijaba <code>0.8.66</code>. Los bloques de este curso usan <code>hyperframes@0.8.176</code> (npm, 19/10/2026) y <code>HYPERFRAMES_NO_TELEMETRY=1</code>. El porqué, y el resto de HyperFrames, está en el <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/ 3</a>.</p>"
           }
         ]
       }
@@ -249,7 +249,7 @@
       "links": [
         {
           "t": "video-demonstrativo: guía de uso",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
           "icone": "video"
         },
         {
@@ -259,7 +259,7 @@
         },
         {
           "t": "Curso 3: HyperFrames desde cero",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
           "icone": "camadas"
         }
       ]
