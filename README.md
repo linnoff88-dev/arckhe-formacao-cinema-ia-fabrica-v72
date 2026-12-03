@@ -4,7 +4,7 @@
 
 Curso 4 de 6 da **Formação Carckhe com IA** do ARCKHÉ AI (conteúdo aberto e gratuito, formato ARCKHÉ AI Learning v7.2), em português, inglês e espanhol.
 
-- Curso: https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/formacao-carckhe-ia-fabrica-v72/ (EN: `/en/`, ES: `/es/`)
+- Curso: https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/formacao-carckhe-ia-fabrica-v72/ (EN: `/en/`, ES: `/es/`)
 - Público: quem já usa Claude Code ou Codex no terminal.
 - Oito aulas: o mapa da fábrica, explicavideos, demonstração de app, docflow e refazvideo, shorts com portão de qualidade, editor de reels por agente, avatar e consentimento, publicação no YouTube em ensaio.
 

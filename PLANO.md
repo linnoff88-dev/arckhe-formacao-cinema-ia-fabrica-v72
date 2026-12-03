@@ -6,7 +6,7 @@ Cada motor é clonado do GitHub num commit fixo (o que está publicado, nêo a c
 Saídas com selo "real": capturadas em 19/10/2026 nesta máquina (Ubuntu, Node 24.13, ffmpeg 6.1.1, Python 3.12, hyperframes 0.8.176, agent-browser 0.6.0).
 Licença: só yt-pubx e cardshorts têm arquivo LICENSE (MIT). Os outros motores sêo código público no GitHub sem arquivo de licença: o curso diz "código público", nunca "licença aberta".
 
-Fontes: READMEs, guias e código commitado dos motores acima; área Vídeos do ARCKHÉ (eventos.ARCKHÉ.pro/videos/, tabela "Por onde começar", 14 linhas, lida em 19/10/2026); `33viralhooks` (só a anatomia do gancho em três camadas); pesquisa §3 (avatares) e §8 (rótulo); `skill-video-demonstrativo` e `videos-edit-curso` (cursos antigos).
+Fontes: READMEs, guias e código commitado dos motores acima; área Vídeos do ARCKHÉ (eventos.ARCKHÉ AI/videos/, tabela "Por onde começar", 14 linhas, lida em 19/10/2026); `33viralhooks` (só a anatomia do gancho em três camadas); pesquisa §3 (avatares) e §8 (rótulo); `skill-video-demonstrativo` e `videos-edit-curso` (cursos antigos).
 
 ## Aulas
 
@@ -23,7 +23,7 @@ Fontes: READMEs, guias e código commitado dos motores acima; área Vídeos do A
 
 Simulaçêo: `simfila` na aula 2 (os cinco serviços do `start` — enviar, conferir, render, montar, publicar — que param e retomam do manifesto; nenhum crédito na simulaçêo). Sem `simconversa`.
 Vídeos: aula 2 = explicativo publicado do iacultivada (release `video-v2.0.0`, PT/EN/ES, legendas `.vtt` do próprio repo) como "o que sai do motor"; aula 4 = "Egito Antigo em um minuto" (release `video-v1.0.0` do docflow; `.vtt` transcrito pelo ARCKHÉvox local em 19/10/2026; quadros olhados: produçêo ARCKHÉ, sem marca alheia). Players de refazvideo (ai-harness) só por link.
-Próximo curso da ordem: curso 5, `https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/ (nêo publicado em 19/10/2026). Anterior: curso 3, `formacao-cARCKHÉ-ia-motion-v72` (nêo publicado em 19/10/2026).
+Próximo curso da ordem: curso 5, `https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/ (nêo publicado em 19/10/2026). Anterior: curso 3, `formacao-cARCKHÉ-ia-motion-v72` (nêo publicado em 19/10/2026).
 Donos de assunto (CURRICULO): HyperFrames/Remotion → curso 3 (só link); ética e rótulo → curso 2 aula 7 (aula 7 daqui trata só consentimento do avatar); reel em 7 etapas, agenda e canal no automático → `do-chat-ao-agente-redes-v72` (só link).
 
 ## Novo / atualizado em relaçêo aos cursos antigos (passo obrigatório do BRIEF)
