@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """qual-motor.py — o mapa da fábrica: do que você TEM e do que QUER ao motor do ARCKHÉ.
 
-A tabela é a da área Vídeos do ARCKHÉ (eventos.ARCKHÉ.pro/videos/, seçêo "Por onde começar", lida em 19/10/2026).
+A tabela é a da área Vídeos do ARCKHÉ (eventos.ARCKHÉ AI/videos/, seçêo "Por onde começar", lida em 19/10/2026).
 A coluna "onde aprender" diz em que aula deste curso (ou em que curso irmêo) o motor aparece.
 
 Uso:  python3 qual-motor.py --lista              # a tabela inteira
