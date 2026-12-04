@@ -111,7 +111,7 @@
         {
           "rot": "Una vez · clonar el curso",
           "icone": "terminal",
-          "conteudo": "mkdir -p ~/projetos && cd ~/projetos\ngit clone https://github.com/linnoff88-dev/formacao-cARCKHÉ-ia-fabrica-v72.git"
+          "conteudo": "mkdir -p ~/projetos && cd ~/projetos\ngit clone https://github.com/linnoff88-dev/formacao-cinema-ia-fabrica-v72.git"
         },
         {
           "rot": "Terminal · verificar el entorno",
@@ -141,7 +141,7 @@
         {
           "rot": "Terminal · preguntarle al mapa",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/formacao-cARCKHÉ-ia-fabrica-v72/kit\npython3 \"$K/qual-motor.py\" --lista | tail -3\npython3 \"$K/qual-motor.py\" tema short; echo \"saída: $?\"\npython3 \"$K/qual-motor.py\" tema podcast; echo \"saída: $?\""
+          "conteudo": "K=~/projetos/formacao-cinema-ia-fabrica-v72/kit\npython3 \"$K/qual-motor.py\" --lista | tail -3\npython3 \"$K/qual-motor.py\" tema short; echo \"saída: $?\"\npython3 \"$K/qual-motor.py\" tema podcast; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -168,13 +168,13 @@
         {
           "titulo": "En los hermanos",
           "texto": [
-            "Película con fotos y cámara 2.5D y anuncio UGC: <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/ 2</a>. Película de la marca a partir del sitio web: curso 5. HyperFrames y Remotion por dentro: curso 3."
+            "Película con fotos y cámara 2.5D y anuncio UGC: <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/ 2</a>. Película de la marca a partir del sitio web: curso 5. HyperFrames y Remotion por dentro: curso 3."
           ]
         },
         {
           "titulo": "En otra formación",
           "texto": [
-            "El reel en 7 etapas, la cinta de canal y la agenda de publicación son de la formación Del chat al agente: <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/ de redes en automático</a>."
+            "El reel en 7 etapas, la cinta de canal y la agenda de publicación son de la formación Del chat al agente: <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/ de redes en automático</a>."
           ]
         }
       ]
@@ -203,7 +203,7 @@
           "titulo": "E3 · Tu caso",
           "min": "5 min",
           "texto": "Piensa en el próximo video que necesitas hacer. Encuentra su línea con <code>--lista</code> y pregúntale al mapa.",
-          "pronto": "<code>python3 ~/projetos/formacao-cARCKHÉ-ia-fabrica-v72/kit/qual-motor.py [tengo] [quiero]; echo \"saída: $?\"</code> → una línea <code>Use: …</code> y <code>saída: 0</code>."
+          "pronto": "<code>python3 ~/projetos/formacao-cinema-ia-fabrica-v72/kit/qual-motor.py [tengo] [quiero]; echo \"saída: $?\"</code> → una línea <code>Use: …</code> y <code>saída: 0</code>."
         }
       ]
     },
@@ -291,12 +291,12 @@
         },
         {
           "t": "El kit de este curso en GitHub",
-          "href": "https://github.com/linnoff88-dev/formacao-cARCKHÉ-ia-fabrica-v72/tree/main/kit",
+          "href": "https://github.com/linnoff88-dev/formacao-cinema-ia-fabrica-v72/tree/main/kit",
           "icone": "git"
         },
         {
           "t": "Curso 3: Motion por código (HyperFrames y Remotion)",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
           "icone": "camadas"
         }
       ]

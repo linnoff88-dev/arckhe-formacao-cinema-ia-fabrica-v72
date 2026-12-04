@@ -87,7 +87,7 @@
         "abas": [
           {
             "rot": "Saída capturada (19/10/2026)",
-            "html": "<pre>0.8.0\ndocflow 0.8.0 · estilos (use `estilo: &lt;nome&gt;` no tema)\n\n  documentario\n    Documentário narrado com cenas geradas por IA (imagem -&gt; vídeo), ritmo calmo.\nslug: egito-antigo\nestilo: \"realistic cARCKHÉtic documentary, natural golden light, 35mm film look\"\nduracao_total: 60\nduracao_cena: 10\nformato: \"16:9\"\nmotor: agnes          # flow | agnes | local\nvoz: nei              # voz do ARCKHÉvox (chatterbox): nei, nei2, bella...</pre><p>O motor e a voz ficam no tema, não no código. Atenção: <code>voz: nei</code> é a voz clonada do próprio Nei, usada com o consentimento dele. Na sua cópia, troque por uma voz de banco ou pela sua, com termo (aula 7). A duração total dividida pela duração da cena dá o número de cenas (60 ÷ 10 = 6).</p>"
+            "html": "<pre>0.8.0\ndocflow 0.8.0 · estilos (use `estilo: &lt;nome&gt;` no tema)\n\n  documentario\n    Documentário narrado com cenas geradas por IA (imagem -&gt; vídeo), ritmo calmo.\nslug: egito-antigo\nestilo: \"realistic cinematic documentary, natural golden light, 35mm film look\"\nduracao_total: 60\nduracao_cena: 10\nformato: \"16:9\"\nmotor: agnes          # flow | agnes | local\nvoz: nei              # voz do ARCKHÉvox (chatterbox): nei, nei2, bella...</pre><p>O motor e a voz ficam no tema, não no código. Atenção: <code>voz: nei</code> é a voz clonada do próprio Nei, usada com o consentimento dele. Na sua cópia, troque por uma voz de banco ou pela sua, com termo (aula 7). A duração total dividida pela duração da cena dá o número de cenas (60 ÷ 10 = 6).</p>"
           },
           {
             "rot": "Cuidado com o publicar",
@@ -158,7 +158,7 @@
         {
           "titulo": "Rosto coberto",
           "texto": [
-            "O rosto do apresentador original nunca aparece: cada print é conferido e coberto com <code>preparar_print.py --cobrir</code>. Direito de imagem e licença de material alheio: <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/ 2, aula 7</a>."
+            "O rosto do apresentador original nunca aparece: cada print é conferido e coberto com <code>preparar_print.py --cobrir</code>. Direito de imagem e licença de material alheio: <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/ 2, aula 7</a>."
           ]
         },
         {
@@ -270,17 +270,17 @@
       "links": [
         {
           "t": "docflow: guia de uso",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
           "icone": "video"
         },
         {
           "t": "refazvideo: guia de uso",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
           "icone": "video"
         },
         {
           "t": "Um vídeo feito pelo refazvideo: AI harness, no player",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
           "icone": "play"
         }
       ]

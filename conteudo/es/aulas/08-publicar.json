@@ -368,23 +368,23 @@
       "titulo": "Siguiente paso",
       "links": [
         {
-          "t": "Curso 5 de la formación: sitios cARCKHÉtográficos (el video se vuelve página)",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-/es/",
+          "t": "Curso 5 de la formación: sitios cinematográficos (el video se vuelve página)",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-/es/",
           "icone": "seta"
         },
         {
           "t": "Agenda, cola y canal en automático (formación Del chat al agente)",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-/es/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-/es/",
           "icone": "calendario"
         },
         {
           "t": "yt-pubx: guía de uso",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-/guia/",
           "icone": "video"
         },
         {
           "t": "El kit de este curso en GitHub",
-          "href": "https://github.com/linnoff88-dev/formacao-cARCKHÉ-ia-fabrica-v72/tree/main/kit",
+          "href": "https://github.com/linnoff88-dev/formacao-cinema-ia-fabrica-v72/tree/main/kit",
           "icone": "git"
         }
       ]

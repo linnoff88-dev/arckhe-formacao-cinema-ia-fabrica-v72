@@ -1,7 +1,7 @@
 {
-  "id": "formacao-cARCKHÉ-ia-fabrica-v72",
+  "id": "formacao-cinema-ia-fabrica-v72",
   "lang": "es",
-  "url": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
   "nome": "La fábrica de video con agentes",
   "sub": "Formación Cine con IA · curso 4 de 6",
   "volta": {
@@ -13,7 +13,7 @@
     "t": "Bloques probados y verificadores",
     "texto": "Toda la salida de las clases sale de la carpeta kit/ de este repositorio. Clona en ~/projetos y ejecuta los mismos bloques.",
     "link": "Abrir el kit en GitHub",
-    "href": "https://github.com/linnoff88-dev/formacao-cARCKHÉ-ia-fabrica-v72/tree/main/kit"
+    "href": "https://github.com/linnoff88-dev/formacao-cinema-ia-fabrica-v72/tree/main/kit"
   },
   "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · Formación Cine con IA, curso 4 de 6 · <a href=\"https://eventos.ARCKHÉ.pro/videos/\">eventos.ARCKHÉ.pro/videos</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guía: cómo aprender inteligencia artificial</a>",
   "videos": {
@@ -23,19 +23,19 @@
       "mp4": "https://github.com/linnoff88-dev/iacultivada/releases/download/video-v2.0.0/iacultivada-pt.mp4",
       "poster": "assets/img/poster-iacultivada.jpg",
       "vtt": "assets/vtt/iacultivada-pt.vtt",
-      "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
       "idiomas": {
         "en": {
           "mp4": "https://github.com/linnoff88-dev/iacultivada/releases/download/video-v2.0.0/iacultivada-en.mp4",
           "vtt": "assets/vtt/iacultivada-en.vtt",
           "duracao": "10 min",
-          "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
         },
         "es": {
           "mp4": "https://github.com/linnoff88-dev/iacultivada/releases/download/video-v2.0.0/iacultivada-es.mp4",
           "vtt": "assets/vtt/iacultivada-es.vtt",
           "duracao": "9 min",
-          "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
         }
       }
     },
@@ -45,7 +45,7 @@
       "mp4": "https://github.com/linnoff88-dev/docflow/releases/download/video-v1.0.0/docflow-egito-pt.mp4",
       "poster": "assets/img/poster-egito.jpg",
       "vtt": "assets/vtt/egito-pt.vtt",
-      "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
     }
   },
   "inicio": {
@@ -55,7 +55,7 @@
     "cta": "Empezar por la clase 1",
     "cta2": {
       "t": "Abrir el kit en GitHub",
-      "href": "https://github.com/linnoff88-dev/formacao-cARCKHÉ-ia-fabrica-v72/tree/main/kit"
+      "href": "https://github.com/linnoff88-dev/formacao-cinema-ia-fabrica-v72/tree/main/kit"
     },
     "capa_alt": "Sala de edición oscura con dos monitores de línea de tiempo y código, una claqueta y un rack de computadoras; a la izquierda el título del curso.",
     "numeros": [

@@ -101,7 +101,7 @@
         {
           "titulo": "Giro",
           "texto": [
-            "Después del gancho, contradice una creencia común del público. Es la que sostiene hasta la prueba. El reel completo en 7 etapas está en el <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/ de redes</a>."
+            "Después del gancho, contradice una creencia común del público. Es la que sostiene hasta la prueba. El reel completo en 7 etapas está en el <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/ de redes</a>."
           ]
         }
       ]
@@ -119,7 +119,7 @@
         {
           "rot": "Terminal · comprobar los guiones",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/formacao-cARCKHÉ-ia-fabrica-v72/kit\ncd ${TMPDIR:-/tmp}/ensaio-fabrica/a5; Q=makeshorts/.claude/skills/makeshorts/scripts\npython3 $Q/qa_roteiro.py \"$K/exemplos/a5-roteiros/bom.md\" --keyword gancho > bom.txt; echo \"bom: $?\"\npython3 $Q/qa_roteiro.py \"$K/exemplos/a5-roteiros/fraco.md\" --keyword gancho > fraco.txt; echo \"fraco: $?\"\ngrep -hE \"❌|RESULTADO\" bom.txt fraco.txt"
+          "conteudo": "K=~/projetos/formacao-cinema-ia-fabrica-v72/kit\ncd ${TMPDIR:-/tmp}/ensaio-fabrica/a5; Q=makeshorts/.claude/skills/makeshorts/scripts\npython3 $Q/qa_roteiro.py \"$K/exemplos/a5-roteiros/bom.md\" --keyword gancho > bom.txt; echo \"bom: $?\"\npython3 $Q/qa_roteiro.py \"$K/exemplos/a5-roteiros/fraco.md\" --keyword gancho > fraco.txt; echo \"fraco: $?\"\ngrep -hE \"❌|RESULTADO\" bom.txt fraco.txt"
         }
       ],
       "saida": {
@@ -315,17 +315,17 @@
       "links": [
         {
           "t": "MakeShorts: guía de uso",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
           "icone": "video"
         },
         {
           "t": "cardshorts: guía de uso",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
           "icone": "camadas"
         },
         {
           "t": "Reel en 7 etapas y canal en automático (formación Del chat al agente)",
-          "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-fabrica-v72/arckhe-formacao-carckhe-ia-fabrica-v72/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/arckhe-formacao-cinema-ia-fabrica-v72/
           "icone": "megafone"
         }
       ]
