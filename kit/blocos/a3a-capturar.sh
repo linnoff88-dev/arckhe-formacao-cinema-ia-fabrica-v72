@@ -1,4 +1,4 @@
-K=~/projetos/formacao-cARCKHÉ-ia-fabrica-v72/kit
+K=~/projetos/formacao-cinema-ia-fabrica-v72/kit
 command -v agent-browser > /dev/null || { echo "FALTA agent-browser: npm i -g agent-browser@0.6.0 && agent-browser install"; exit 1; }
 E=${TMPDIR:-/tmp}/ensaio-fabrica/a3; rm -rf "$E"; mkdir -p "$E"; cd "$E"
 git clone -q https://github.com/linnoff88-dev/video-demonstrativo.git && git -C video-demonstrativo checkout -q a87b382
